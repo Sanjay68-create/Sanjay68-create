@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Sanjay K 👋
 
-<!--
-**Sanjay68-create/Sanjay68-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.Tech in Computational Biology @ IIIT Delhi** | *B.Sc. Biotechnology & M.Sc. Biophysics*
 
-Here are some ideas to get you started:
+I work at the intersection of **Data Science, Machine Learning, and Computational Biology**—building leak-free predictive models, statistical pipelines, and analytical workflows for biological and tabular data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Technical Stack
+- **Languages & Querying:** Python, SQL, Bash
+- **ML & Data Analysis:** NumPy, Pandas, Scikit-Learn, XGBoost, LightGBM, CatBoost, PyTorch, SHAP
+- **Bioinformatics & Cheminformatics:** Biopython, RDKit, Protein Language Models (ESM-2, ProtT5), Variant Calling Pipelines
+
+#### Featured Work *(Updating Through Jan 2027)*
+- **Epigenomics Gene Expression ML Pipeline:** Multi-model regression benchmark (`19,955` genes) with strict inside-fold scaling, SHAP feature attribution, and RNA kinetics residual analysis.
+- **HBB Variant Analysis Pipeline (`MT26259_HBB_Variant_Pipeline`):** End-to-end genomic variant calling and annotation workflow.
+- **Clinical Cohort SQL & Risk Analytics *(In Progress)*:** Normalized relational schema, CTE/window-function cohort queries, and imbalanced classification.
+
+#### Connect
+- **GitHub:** [@Sanjay68-create](https://github.com/Sanjay68-create)
+- **LinkedIn:** *(Add your LinkedIn URL here)*
