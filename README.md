@@ -16,4 +16,3 @@ I work at the intersection of **Data Science, Machine Learning, and Computationa
 
 #### Connect
 - **GitHub:** [@Sanjay68-create](https://github.com/Sanjay68-create)
-- **LinkedIn:** *(Add your LinkedIn URL here)*
